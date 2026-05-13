@@ -1,0 +1,90 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  margin: 0;
+  cursor: pointer;
+  white-space: nowrap;
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0;
+  color: var(--color-text-inverse);
+  background: var(--color-background-primary-btn);
+  transition:
+    background-color 120ms ease,
+    border-color 120ms ease,
+    color 120ms ease;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.btn--lg {
+  padding: var(--spacing-lg) var(--spacing-2xl);
+  font-size: var(--text-s2-size);
+  line-height: var(--text-s2-line-height);
+}
+
+.btn--md {
+  padding: var(--spacing-md) var(--spacing-xl);
+  font-size: var(--text-b1-size);
+  line-height: var(--text-b1-line-height);
+}
+
+.btn--sm {
+  padding: var(--spacing-sm) var(--spacing-lg);
+  font-size: var(--text-b3-size);
+  line-height: var(--text-b3-line-height);
+}
+
+.btn--primary {
+  background: var(--color-background-primary-btn);
+}
+
+.btn--secondary {
+  background: var(--color-background-secondary-btn);
+}
+
+.btn--primary:hover:not(:disabled),
+.btn--secondary:hover:not(:disabled) {
+  background: var(--color-background-active);
+}
+
+.btn--primary:active:not(:disabled),
+.btn--secondary:active:not(:disabled) {
+  background: var(--color-background-pressed);
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--color-text-primary);
+  border: 2px solid var(--color-border-primary);
+  border-radius: 9999px;
+}
+
+.btn--outline.btn--lg {
+  padding: var(--spacing-sm) var(--spacing-xl);
+}
+
+.btn--outline.btn--md {
+  padding: var(--spacing-xs) var(--spacing-lg);
+}
+
+.btn--outline.btn--sm {
+  padding: var(--spacing-xxs) var(--spacing-sm);
+}
+
+.btn--outline:hover:not(:disabled) {
+  background: var(--color-background-active);
+  border-color: var(--color-background-active);
+  color: var(--color-text-inverse);
+}
+
+.btn--outline:active:not(:disabled) {
+  background: var(--color-background-pressed);
+  border-color: var(--color-background-pressed);
+  color: var(--color-text-inverse);
+}

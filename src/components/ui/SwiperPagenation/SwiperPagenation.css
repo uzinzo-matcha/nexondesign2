@@ -1,0 +1,46 @@
+.swiper-pagenation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+  width: 255px;
+  overflow: hidden;
+  border: 0;
+  margin: 0;
+  text-align: left;
+  color: var(--color-text-inverse);
+  font-family: var(--font-family-base);
+  background: var(--color-background-pagenation);
+  transition: background-color 120ms ease;
+}
+
+button.swiper-pagenation {
+  cursor: pointer;
+}
+
+.swiper-pagenation--active {
+  background: var(--color-background-active);
+}
+
+.swiper-pagenation__game-name {
+  font-family: var(--text-b4-family);
+  font-size: var(--text-b4-size);
+  line-height: var(--text-b4-line-height);
+  font-weight: var(--text-b4-weight);
+  letter-spacing: var(--text-b4-letter-spacing);
+}
+
+.swiper-pagenation__event-name {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--text-s1-family);
+  font-size: var(--text-s1-size);
+  line-height: var(--text-s1-line-height);
+  font-weight: var(--text-s1-weight);
+  letter-spacing: var(--text-s1-letter-spacing);
+}

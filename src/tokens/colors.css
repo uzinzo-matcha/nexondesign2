@@ -1,0 +1,127 @@
+:root {
+  /* ============================================================
+   * PRIMITIVE
+   * Figma 원본 색상 팔레트. 직접 사용을 지양하고 가급적 Semantic을 사용.
+   * ============================================================ */
+
+  /* --- Primary --- */
+  --color-primary-50: #e6f1ff;
+  --color-primary-100: #b1d5ff;
+  --color-primary-200: #8bc0ff;
+  --color-primary-300: #55a4ff;
+  --color-primary-400: #3592ff;
+  --color-primary-500: #0277ff;
+  --color-primary-600: #026ce8;
+  --color-primary-700: #0154b5;
+  --color-primary-800: #01418c;
+  --color-primary-900: #01326b;
+
+  /* --- Yellow --- */
+  --color-yellow-50: #fdf2e9;
+  --color-yellow-100: #f9d6bc;
+  --color-yellow-200: #f7c29c;
+  --color-yellow-300: #f3a66e;
+  --color-yellow-400: #f19552;
+  --color-yellow-500: #ed7a27;
+  --color-yellow-600: #d86f23;
+  --color-yellow-700: #a8571c;
+  --color-yellow-800: #824315;
+  --color-yellow-900: #643310;
+
+  /* --- Blue --- */
+  --color-blue-50: #e6fbfb;
+  --color-blue-100: #b0f4f1;
+  --color-blue-200: #8aeeeb;
+  --color-blue-300: #54e7e2;
+  --color-blue-400: #33e2dc;
+  --color-blue-500: #00dbd3;
+  --color-blue-600: #00c7c0;
+  --color-blue-700: #009b96;
+  --color-blue-800: #007874;
+  --color-blue-900: #005c59;
+
+  /* --- Green --- */
+  --color-green-50: #eafbf2;
+  --color-green-100: #bef3d6;
+  --color-green-200: #9eedc3;
+  --color-green-300: #72e4a7;
+  --color-green-400: #56df96;
+  --color-green-500: #2cd77c;
+  --color-green-600: #28c471;
+  --color-green-700: #1f9958;
+  --color-green-800: #187644;
+  --color-green-900: #125a34;
+
+  /* --- Grey --- */
+  --color-grey-50: #f9f9f9;
+  --color-grey-100: #f2f2f2;
+  --color-grey-200: #dddddd;
+  --color-grey-300: #bbbbbb;
+  --color-grey-400: #999999;
+  --color-grey-500: #888888;
+  --color-grey-600: #666666;
+  --color-grey-700: #505050;
+  --color-grey-800: #333333;
+  --color-grey-900: #1a1a1a;
+
+  /* --- White (alpha) --- */
+  --color-white-100: #ffffff;
+  --color-white-90: #ffffffe5;
+  --color-white-80: #ffffffcc;
+  --color-white-70: #ffffffb2;
+  --color-white-60: #ffffff99;
+  --color-white-50: #ffffff80;
+  --color-white-40: #ffffff66;
+  --color-white-30: #ffffff4d;
+  --color-white-20: #ffffff33;
+  --color-white-10: #ffffff1a;
+
+  /* --- Black (alpha) --- */
+  --color-black-100: #000000;
+  --color-black-90: #000000e5;
+  --color-black-80: #000000cc;
+  --color-black-70: #000000b2;
+  --color-black-60: #00000099;
+  --color-black-50: #00000080;
+  --color-black-40: #00000066;
+  --color-black-30: #0000004d;
+  --color-black-20: #00000033;
+  --color-black-10: #0000001a;
+
+  /* ============================================================
+   * SEMANTIC
+   * UI 맥락별 토큰. 컴포넌트는 이 값을 사용.
+   * ============================================================ */
+
+  /* --- Text --- */
+  --color-text-primary: var(--color-grey-900);
+  --color-text-secondary: var(--color-grey-600);
+  --color-text-grey: var(--color-grey-400);
+  --color-text-inverse: var(--color-white-100);
+  --color-text-recommend: var(--color-blue-500);
+  --color-text-footer-link: var(--color-white-60);
+  --color-text-footer-caption: var(--color-white-50);
+
+  /* --- Background --- */
+  --color-background-white: var(--color-white-100);
+  --color-background-grey: var(--color-grey-50);
+  --color-background-active: var(--color-primary-500);
+  --color-background-pressed: var(--color-primary-700);
+  --color-background-recommend: var(--color-blue-500);
+  --color-background-pick: var(--color-yellow-500);
+  --color-background-update: var(--color-green-500);
+  --color-background-primary-btn: var(--color-grey-900);
+  --color-background-secondary-btn: var(--color-grey-700);
+  --color-background-footer: var(--color-grey-800);
+  --color-background-divider: var(--color-white-20);
+  --color-background-pagenation: var(--color-white-10);
+
+  /* --- Border --- */
+  --color-border-primary: var(--color-grey-900);
+  --color-border-secondary: var(--color-grey-300);
+  --color-border-focus: var(--color-primary-600);
+
+  /* --- Icon --- */
+  --color-icon-grey: var(--color-grey-800);
+  --color-icon-light-grey: var(--color-grey-300);
+}

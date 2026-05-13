@@ -1,0 +1,147 @@
+{
+  "_설명": "Figma Code Connect 매핑. Claude Code에서 get_code_connect_suggestions 실행 후 자동 생성됨.",
+  "_node": "Figma 노드의 시각적 형태가 명명과 다를 경우 visualNote에 표기.",
+  "fileKey": "xhtdCrRugHzyYktw9krumg",
+  "mappings": {
+    "45:328": {
+      "figmaName": "Banner",
+      "component": "Banner",
+      "import": "@/components/ui/Banner",
+      "path": "src/components/ui/Banner/Banner.tsx",
+      "visualNote": "1920×560 풀와이드 히어로 배너. 단일 이미지 컴포넌트. 디폴트 이미지는 마비노기 모바일 카카오톡 이모티콘 광고. src/alt props로 임의 이미지 교체 가능."
+    },
+    "6:1185": {
+      "figmaName": "newpage",
+      "component": "IconNewpage",
+      "import": "@/components/ui/Icon",
+      "path": "src/components/ui/Icon/IconNewpage.tsx"
+    },
+    "6:1189": {
+      "figmaName": "menu",
+      "component": "IconMenu",
+      "import": "@/components/ui/Icon",
+      "path": "src/components/ui/Icon/IconMenu.tsx"
+    },
+    "6:1186": {
+      "figmaName": "chevronRight",
+      "component": "IconChevronLeft",
+      "import": "@/components/ui/Icon",
+      "path": "src/components/ui/Icon/IconChevronLeft.tsx",
+      "visualNote": "Figma 노드명이 'chevronRight'지만 시각적으로 '<' (좌측 셰브론). 업계 컨벤션에 맞춰 IconChevronLeft로 매핑."
+    },
+    "6:1187": {
+      "figmaName": "chevronLeft",
+      "component": "IconChevronRight",
+      "import": "@/components/ui/Icon",
+      "path": "src/components/ui/Icon/IconChevronRight.tsx",
+      "visualNote": "Figma 노드명이 'chevronLeft'지만 시각적으로 '>' (우측 셰브론). 업계 컨벤션에 맞춰 IconChevronRight로 매핑."
+    },
+    "6:1188": {
+      "figmaName": "search",
+      "component": "IconSearch",
+      "import": "@/components/ui/Icon",
+      "path": "src/components/ui/Icon/IconSearch.tsx"
+    },
+    "6:1191": {
+      "figmaName": "location",
+      "component": "IconLocation",
+      "import": "@/components/ui/Icon",
+      "path": "src/components/ui/Icon/IconLocation.tsx"
+    },
+    "6:1184": {
+      "figmaName": "desktop",
+      "component": "IconDesktop",
+      "import": "@/components/ui/Icon",
+      "path": "src/components/ui/Icon/IconDesktop.tsx"
+    },
+    "6:1190": {
+      "figmaName": "mobile",
+      "component": "IconMobile",
+      "import": "@/components/ui/Icon",
+      "path": "src/components/ui/Icon/IconMobile.tsx"
+    },
+    "6:1233": {
+      "figmaName": "card",
+      "component": "IconCard",
+      "import": "@/components/ui/Icon",
+      "path": "src/components/ui/Icon/IconCard.tsx"
+    },
+    "7:1193": {
+      "figmaName": "pagenation",
+      "component": "SwiperPagenation",
+      "import": "@/components/ui/SwiperPagenation",
+      "path": "src/components/ui/SwiperPagenation/SwiperPagenation.tsx",
+      "visualNote": "단일 아이템(칩) 컴포넌트. state=default/active의 두 variant를 props로 노출. Figma 원본 철자 'Pagenation' 보존(토큰 --color-background-pagenation와 동일 규칙)."
+    },
+    "10:454": {
+      "figmaName": "footer",
+      "component": "Footer",
+      "import": "@/components/ui/Footer",
+      "path": "src/components/ui/Footer/Footer.tsx",
+      "visualNote": "footer 섹션 노드. 내부 메인 프레임은 17:289. 링크 14개(2행) + 회사정보 2줄 + 카피라이트."
+    },
+    "8:88": {
+      "figmaName": "type=recommend",
+      "component": "Badge",
+      "import": "@/components/ui/Badge",
+      "path": "src/components/ui/Badge/Badge.tsx",
+      "visualNote": "Badge variant=recommend. children='추천'."
+    },
+    "8:87": {
+      "figmaName": "type=pick",
+      "component": "Badge",
+      "import": "@/components/ui/Badge",
+      "path": "src/components/ui/Badge/Badge.tsx",
+      "visualNote": "Badge variant=pick. children='Pick'."
+    },
+    "9:430": {
+      "figmaName": "updateBadge",
+      "component": "Badge",
+      "import": "@/components/ui/Badge",
+      "path": "src/components/ui/Badge/Badge.tsx",
+      "visualNote": "Badge variant=update. children='Update'. 배경은 --color-background-update (green/500)."
+    },
+    "8:112": {
+      "figmaName": "status=default",
+      "component": "RecommendItem",
+      "import": "@/components/ui/RecommendItem",
+      "path": "src/components/ui/RecommendItem/RecommendItem.tsx",
+      "visualNote": "RecommendItem status=default. 153×324, 이미지존 192h + 게임 정보(뱃지+이름)."
+    },
+    "8:111": {
+      "figmaName": "status=hover",
+      "component": "RecommendItem",
+      "import": "@/components/ui/RecommendItem",
+      "path": "src/components/ui/RecommendItem/RecommendItem.tsx",
+      "visualNote": "RecommendItem status=hover. default와 동일하되 box-shadow: 0 0 var(--spacing-sm) var(--color-black-10) 적용."
+    },
+    "9:563": {
+      "figmaName": "status=default, style=vertical",
+      "component": "CardItem",
+      "import": "@/components/ui/CardItem",
+      "path": "src/components/ui/CardItem/CardItem.tsx",
+      "visualNote": "CardItem style='vertical' default. 300×326. 이미지(300×200) 위 + 정보(이름/카테고리/Update 뱃지/디바이스 아이콘) 아래."
+    },
+    "9:581": {
+      "figmaName": "status=hover, style=vertical",
+      "component": "CardItem",
+      "import": "@/components/ui/CardItem",
+      "path": "src/components/ui/CardItem/CardItem.tsx",
+      "visualNote": "CardItem style='vertical' hover. CSS :hover로 box-shadow + 이미지 scale(1.1) 적용 (별도 prop 없음)."
+    },
+    "9:630": {
+      "figmaName": "status=default, style=horizontal",
+      "component": "CardItem",
+      "import": "@/components/ui/CardItem",
+      "path": "src/components/ui/CardItem/CardItem.tsx",
+      "visualNote": "CardItem style='horizontal' default. 600×200. 이미지(300×200) 좌측 + 정보(300×200) 우측."
+    },
+    "9:642": {
+      "figmaName": "status=hover, style=horizontal",
+      "component": "CardItem",
+      "import": "@/components/ui/CardItem",
+      "path": "src/components/ui/CardItem/CardItem.tsx",
+      "visualNote": "CardItem style='horizontal' hover. CSS :hover로 box-shadow + 이미지 scale(1.1) 적용 (별도 prop 없음)."
+    }
+  }
+}

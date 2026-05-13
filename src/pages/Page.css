@@ -1,0 +1,211 @@
+/* =====================================================================
+ * Page (Figma 7:1228) — NEXON 메인 페이지
+ *
+ * Layout:
+ * - 외곽 wrapper: 전체 viewport, 흰색 배경
+ * - GNB / Banner / Footer: full-width
+ * - Container: max-width 1280px, 중앙 정렬 (Figma 원본 1920px 페이지에서
+ *   좌우 320px 여백 = 1280px 중앙 컨테이너 패턴)
+ * ===================================================================== */
+
+.page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--color-background-white);
+  font-family: var(--font-family-base);
+  color: var(--color-text-primary);
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Banner -------------------------------------------------------- */
+
+.page__banner {
+  width: 100%;
+  height: 560px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.page__banner-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* --- Container (max-width 1280) ----------------------------------- */
+
+.page__container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: var(--spacing-3xl) var(--spacing-2xl);
+  display: flex;
+  flex-direction: column;
+  gap: 59px;
+  box-sizing: border-box;
+}
+
+/* Section 1: 추천게임 + 로그인 --------------------------------------- */
+
+.page__section--top {
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: stretch;
+  width: 100%;
+}
+
+.page__recommend {
+  flex: 1 1 auto;
+  width: 797px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+.page__h1 {
+  margin: 0;
+  font-family: var(--text-h1-family);
+  font-size: var(--text-h1-size);
+  line-height: var(--text-h1-line-height);
+  font-weight: var(--text-h1-weight);
+  letter-spacing: var(--text-h1-letter-spacing);
+  color: var(--color-text-primary);
+}
+
+.page__recommend-subtitle {
+  margin: 0;
+  margin-top: calc(-1 * var(--spacing-xs));
+  font-family: var(--text-s2-family);
+  font-size: var(--text-s2-size);
+  line-height: var(--text-s2-line-height);
+  font-weight: var(--text-s2-weight);
+  color: var(--color-text-recommend);
+}
+
+.page__recommend-list {
+  display: flex;
+  gap: var(--spacing-xs);
+  align-items: stretch;
+}
+
+/* LoginBox ---------------------------------------------------------- */
+
+.page-loginbox {
+  width: 463px;
+  flex-shrink: 0;
+  background-color: var(--color-background-white);
+  padding: 60px var(--spacing-3xl);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  justify-content: center;
+}
+
+.page-loginbox__buttons {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xxs);
+  width: 100%;
+}
+
+.page-loginbox__primary {
+  width: 100%;
+}
+
+.page-loginbox__secondary-row {
+  display: flex;
+  gap: var(--spacing-none);
+  width: 100%;
+}
+
+.page-loginbox__secondary {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.page-loginbox__links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.page-loginbox__links-left {
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: center;
+}
+
+.page-loginbox__link {
+  font-family: var(--text-b5-family);
+  font-size: var(--text-b5-size);
+  line-height: var(--text-b5-line-height);
+  font-weight: var(--text-b5-weight);
+  color: var(--color-text-secondary);
+  text-decoration: none;
+}
+
+.page-loginbox__link:hover {
+  text-decoration: underline;
+}
+
+/* Section 2: 전체 게임 ----------------------------------------------- */
+
+.page__section--games {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  width: 100%;
+}
+
+.page__games-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.page__games-title {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--spacing-xs);
+}
+
+.page__community-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-family: var(--text-b2-family);
+  font-size: var(--text-b2-size);
+  line-height: var(--text-b2-line-height);
+  font-weight: var(--text-b2-weight);
+  color: var(--color-text-primary);
+  text-decoration: none;
+  padding-bottom: var(--spacing-xs);
+}
+
+.page__community-link:hover {
+  text-decoration: underline;
+}
+
+.page__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  align-items: flex-end;
+  padding: var(--spacing-2xl);
+  background-color: var(--color-background-white);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.page__cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: var(--spacing-xl);
+  row-gap: 50px;
+  width: 100%;
+}

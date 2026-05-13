@@ -1,0 +1,11 @@
+export { Icon } from "./Icon";
+export type { IconProps } from "./Icon";
+export { IconNewpage } from "./IconNewpage";
+export { IconMenu } from "./IconMenu";
+export { IconChevronLeft } from "./IconChevronLeft";
+export { IconChevronRight } from "./IconChevronRight";
+export { IconSearch } from "./IconSearch";
+export { IconLocation } from "./IconLocation";
+export { IconDesktop } from "./IconDesktop";
+export { IconMobile } from "./IconMobile";
+export { IconCard } from "./IconCard";

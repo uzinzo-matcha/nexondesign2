@@ -1,0 +1,38 @@
+.filter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xxs) var(--spacing-xs);
+  border: 0;
+  background-color: transparent;
+  /* ⚠️ 누락된 토큰 — radius 12px (radius 토큰 미정의, docs/design-tokens.md 참조) */
+  border-radius: 12px;
+  color: var(--color-text-secondary);
+  font-family: var(--text-b5-family);
+  font-size: var(--text-b5-size);
+  line-height: var(--text-b5-line-height);
+  font-weight: var(--text-b5-weight);
+  letter-spacing: var(--text-b5-letter-spacing);
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 120ms ease,
+    color 120ms ease;
+}
+
+.filter:hover {
+  background-color: var(--color-background-white);
+  color: var(--color-background-active);
+}
+
+.filter:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+.filter--active,
+.filter--active:hover {
+  background-color: var(--color-background-primary-btn);
+  color: var(--color-text-inverse);
+}

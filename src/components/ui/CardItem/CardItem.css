@@ -1,0 +1,123 @@
+.card-item {
+  position: relative;
+  display: flex;
+  background-color: var(--color-background-white);
+  transition: box-shadow 0.15s ease;
+  box-sizing: border-box;
+}
+
+.card-item--vertical {
+  flex-direction: column;
+  width: 300px;
+  height: 326px;
+}
+
+.card-item--horizontal {
+  flex-direction: row;
+  width: 600px;
+  height: 200px;
+}
+
+.card-item:hover {
+  box-shadow: 0 0 var(--spacing-sm) var(--color-black-10);
+}
+
+.card-item__image {
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.card-item--vertical .card-item__image {
+  width: 300px;
+  height: 200px;
+}
+
+.card-item--horizontal .card-item__image {
+  width: 300px;
+  height: 200px;
+}
+
+.card-item__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.2s ease;
+}
+
+.card-item:hover .card-item__image img {
+  transform: scale(1.1);
+}
+
+.card-item__info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: stretch;
+  flex: 1 0 0;
+  min-width: 0;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-lg) var(--spacing-none);
+}
+
+.card-item--horizontal .card-item__info {
+  width: 300px;
+  padding: var(--spacing-lg);
+}
+
+.card-item__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  min-width: 0;
+}
+
+.card-item__name {
+  margin: 0;
+  color: var(--color-text-primary);
+  font-family: var(--text-s2-family);
+  font-size: var(--text-s2-size);
+  line-height: var(--text-s2-line-height);
+  font-weight: var(--text-s2-weight);
+  letter-spacing: var(--text-s2-letter-spacing);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-item__category {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-family: var(--text-b5-family);
+  font-size: var(--text-b5-size);
+  line-height: var(--text-b5-line-height);
+  font-weight: var(--text-b5-weight);
+  letter-spacing: var(--text-b5-letter-spacing);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-item__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: var(--spacing-xs);
+}
+
+.card-item__meta-spacer {
+  display: inline-block;
+}
+
+.card-item__devices {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  margin-left: auto;
+}
+
+.card-item__device-icon {
+  color: var(--color-icon-light-grey);
+}

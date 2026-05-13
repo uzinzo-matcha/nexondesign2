@@ -1,0 +1,122 @@
+:root {
+  /* ============================================================
+   * PRIMITIVE — Family
+   * ============================================================ */
+  --font-family-base:
+    "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Noto Sans KR", sans-serif;
+
+  /* ============================================================
+   * PRIMITIVE — Weight
+   * ============================================================ */
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+
+  /* ============================================================
+   * PRIMITIVE — Size
+   * ============================================================ */
+  --font-size-10: 10px;
+  --font-size-11: 11px;
+  --font-size-12: 12px;
+  --font-size-13: 13px;
+  --font-size-14: 14px;
+  --font-size-15: 15px;
+  --font-size-16: 16px;
+  --font-size-18: 18px;
+  --font-size-24: 24px;
+  --font-size-28: 28px;
+
+  /* ============================================================
+   * PRIMITIVE — Line Height
+   * ============================================================ */
+  --line-height-14: 14px;
+  --line-height-16: 16px;
+  --line-height-18: 18px;
+  --line-height-20: 20px;
+  --line-height-28: 28px;
+  --line-height-32: 32px;
+
+  /* ============================================================
+   * SEMANTIC — Composite text styles (Figma `Type/*`)
+   * Composite는 CSS에서 한 변수로 표현 불가 → 속성별로 분해.
+   * 컴포넌트에서는 family/size/line-height/weight/letter-spacing
+   * 5개를 함께 적용.
+   * ============================================================ */
+
+  /* H1Headline */
+  --text-h1-family: var(--font-family-base);
+  --text-h1-size: var(--font-size-28);
+  --text-h1-line-height: var(--line-height-32);
+  --text-h1-weight: var(--font-weight-bold);
+  --text-h1-letter-spacing: 0;
+
+  /* H2Headline */
+  --text-h2-family: var(--font-family-base);
+  --text-h2-size: var(--font-size-24);
+  --text-h2-line-height: var(--line-height-28);
+  --text-h2-weight: var(--font-weight-bold);
+  --text-h2-letter-spacing: 0;
+
+  /* S1Subtitle */
+  --text-s1-family: var(--font-family-base);
+  --text-s1-size: var(--font-size-18);
+  --text-s1-line-height: var(--line-height-20);
+  --text-s1-weight: var(--font-weight-bold);
+  --text-s1-letter-spacing: 0;
+
+  /* S2Subtitle */
+  --text-s2-family: var(--font-family-base);
+  --text-s2-size: var(--font-size-16);
+  --text-s2-line-height: var(--line-height-20);
+  --text-s2-weight: var(--font-weight-bold);
+  --text-s2-letter-spacing: 0;
+
+  /* B1Body (bold) */
+  --text-b1-family: var(--font-family-base);
+  --text-b1-size: var(--font-size-15);
+  --text-b1-line-height: var(--line-height-18);
+  --text-b1-weight: var(--font-weight-bold);
+  --text-b1-letter-spacing: 0;
+
+  /* B2Body (regular) */
+  --text-b2-family: var(--font-family-base);
+  --text-b2-size: var(--font-size-14);
+  --text-b2-line-height: var(--line-height-16);
+  --text-b2-weight: var(--font-weight-regular);
+  --text-b2-letter-spacing: 0;
+
+  /* B3Body (bold 14) */
+  --text-b3-family: var(--font-family-base);
+  --text-b3-size: var(--font-size-14);
+  --text-b3-line-height: var(--line-height-16);
+  --text-b3-weight: var(--font-weight-bold);
+  --text-b3-letter-spacing: 0;
+
+  /* B4Body (bold 13) */
+  --text-b4-family: var(--font-family-base);
+  --text-b4-size: var(--font-size-13);
+  --text-b4-line-height: var(--line-height-16);
+  --text-b4-weight: var(--font-weight-bold);
+  --text-b4-letter-spacing: 0;
+
+  /* B5Body (regular 12) */
+  --text-b5-family: var(--font-family-base);
+  --text-b5-size: var(--font-size-12);
+  --text-b5-line-height: var(--line-height-14);
+  --text-b5-weight: var(--font-weight-regular);
+  --text-b5-letter-spacing: 0;
+
+  /* C1Caption */
+  --text-c1-family: var(--font-family-base);
+  --text-c1-size: var(--font-size-11);
+  --text-c1-line-height: var(--line-height-16);
+  --text-c1-weight: var(--font-weight-regular);
+  --text-c1-letter-spacing: -0.3px;
+
+  /* C2Caption */
+  --text-c2-family: var(--font-family-base);
+  --text-c2-size: var(--font-size-10);
+  --text-c2-line-height: var(--line-height-16);
+  --text-c2-weight: var(--font-weight-regular);
+  --text-c2-letter-spacing: -0.3px;
+}

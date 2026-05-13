@@ -1,0 +1,1 @@
+- [Figma MCP availability](mcp-availability.md) — Figma MCP tools (get_design_context, get_screenshot) are NOT exposed to figma-implementer subagent in current setup; only Read/Write/Edit/Bash available

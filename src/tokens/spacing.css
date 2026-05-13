@@ -1,0 +1,18 @@
+:root {
+  /* ============================================================
+   * SPACING (Primitive)
+   * Figma `Spacing/*` 변수에서 추출. CSS 프리픽스(--spacing-)가
+   * 카테고리 역할을 하므로 Figma의 `Spacing/` 접두는 제거.
+   * ============================================================ */
+
+  --spacing-none: 0;
+  --spacing-3xs: 2px;
+  --spacing-xxs: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 20px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 32px;
+  --spacing-3xl: 40px;
+}
